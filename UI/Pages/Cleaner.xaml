@@ -1,0 +1,61 @@
+<Page x:Class="GouveActivatorPro.UI.Pages.Cleaner"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Limpeza"
+      Background="#0F172A"
+      Foreground="White">
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBlock Text="🧹 Limpeza do Sistema" 
+                       FontSize="20" 
+                       FontWeight="Bold"
+                       Foreground="#3B82F6"
+                       Margin="0,0,0,15"/>
+
+            <StackPanel Margin="0,0,0,15">
+                <Button Content="Limpar Temp" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="250"
+                        Height="40"
+                        Margin="0,0,0,10"
+                        Click="CleanTemp_Click"/>
+                <Button Content="Limpar Prefetch" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="250"
+                        Height="40"
+                        Margin="0,0,0,10"
+                        Click="CleanPrefetch_Click"/>
+                <Button Content="Limpar Cache" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="250"
+                        Height="40"
+                        Margin="0,0,0,10"
+                        Click="CleanCache_Click"/>
+                <Button Content="Esvaziar Lixeira" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="250"
+                        Height="40"
+                        Margin="0,0,0,10"
+                        Click="EmptyRecyclebin_Click"/>
+                <Button Content="EXECUTAR TUDO" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="250"
+                        Height="45"
+                        Background="#22C55E"
+                        Click="CleanAll_Click"/>
+            </StackPanel>
+
+            <ProgressBar x:Name="ProgressBar" 
+                         Height="8" 
+                         Background="#1E293B"
+                         Foreground="#3B82F6"
+                         Value="0"
+                         Margin="0,0,0,15"/>
+
+            <TextBlock x:Name="StatusText" 
+                       Text="Aguardando ação..."
+                       Foreground="#9CA3AF"
+                       FontSize="12"/>
+        </StackPanel>
+    </Grid>
+</Page>

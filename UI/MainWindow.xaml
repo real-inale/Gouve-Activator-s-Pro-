@@ -1,0 +1,96 @@
+<Window x:Class="GouveActivatorPro.UI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gouve-Activator-s-Pro" 
+        Height="600" 
+        Width="800"
+        Background="#0F172A"
+        Foreground="White"
+        WindowStartupLocation="CenterScreen"
+        Icon="pack://application:,,,/Assets/logo.png">
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <!-- Título -->
+            <TextBlock Text="Gouve-Activator-s-Pro" 
+                       FontSize="32" 
+                       FontWeight="Bold"
+                       Foreground="#3B82F6"
+                       TextAlignment="Center"
+                       Margin="0,0,0,20"/>
+
+            <TextBlock Text="Ferramenta Profissional Windows Toolkit" 
+                       FontSize="14" 
+                       Foreground="#9CA3AF"
+                       TextAlignment="Center"
+                       Margin="0,0,0,20"/>
+
+            <Separator Foreground="#3B82F6" Margin="0,0,0,20"/>
+
+            <!-- Seleção Windows -->
+            <TextBlock Text="Selecione a versão do Windows:" 
+                       FontSize="12" 
+                       Foreground="#9CA3AF"
+                       Margin="0,0,0,10"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,20">
+                <Button Content="Windows 10" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="150"
+                        Height="40"
+                        Margin="0,0,20,0"
+                        Click="Windows10_Click"/>
+                <Button Content="Windows 11" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="150"
+                        Height="40"
+                        Click="Windows11_Click"/>
+            </StackPanel>
+
+            <Separator Foreground="#3B82F6" Margin="0,0,0,20"/>
+
+            <!-- Menu Principal -->
+            <StackPanel Margin="0,0,0,20">
+                <Button Content="🔑 Ativadores" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="300"
+                        Height="45"
+                        Margin="0,0,0,10"
+                        Click="Activators_Click"/>
+                <Button Content="📦 Aplicativos Pós-Formatação" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="300"
+                        Height="45"
+                        Margin="0,0,0,10"
+                        Click="Installer_Click"/>
+                <Button Content="🧹 Limpeza do Sistema" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="300"
+                        Height="45"
+                        Margin="0,0,0,10"
+                        Click="Cleaner_Click"/>
+                <Button Content="🛡️ Verificação do Antivírus" 
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Width="300"
+                        Height="45"
+                        Click="Antivirus_Click"/>
+            </StackPanel>
+
+            <Separator Foreground="#3B82F6" Margin="0,0,0,20"/>
+
+            <!-- Status -->
+            <TextBlock x:Name="StatusText" 
+                       Text="Pronto para uso." 
+                       Foreground="#22C55E"
+                       TextAlignment="Center"
+                       FontSize="11"
+                       Margin="0,0,0,10"/>
+
+            <!-- Barra de Progresso -->
+            <ProgressBar x:Name="ProgressBar" 
+                         Height="5" 
+                         Background="#1E293B"
+                         Foreground="#3B82F6"
+                         Value="0"/>
+        </StackPanel>
+    </Grid>
+</Window>
